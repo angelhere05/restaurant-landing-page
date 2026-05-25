@@ -1,0 +1,154 @@
+html, body{
+    background-color:azure;
+}
+
+.menu{
+    margin: 90px auto;
+    width: 80%;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #28a745;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    font-weight: bold;
+    font-size: 16px;
+    opacity: 0;
+    transform: translateX(400px);
+    transition: all 0.3s ease-in-out;
+    z-index: 1000;
+}
+
+.notification.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.btn-cart {
+    position: relative;
+    margin-left: 15px;
+}
+
+.btn-cart .badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    font-size: 0.7rem;
+}
+
+.offcanvas {
+    width: 350px !important;
+}
+
+.offcanvas-body {
+    display: flex;
+    flex-direction: column;
+}
+
+#list-cart {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.list-group-item {
+    padding: 12px 15px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.list-group-item:last-child {
+    border-bottom: none;
+}
+
+.container-about{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:40px;
+
+    width:80%;
+    margin:90px auto;
+    flex-wrap:wrap;
+}
+
+.about-us{
+    flex:1;
+    min-width:300px;
+}
+
+.about-us img{
+    width:100%;
+    height:auto;
+    border-radius:10px;
+}
+
+.who-we-are{
+    flex:1;
+    min-width:300px;
+}
+
+.reserve{
+    width:50%;
+    margin:90px auto;
+}
+
+.reserve .camp{
+    width: 100%;
+    border-radius: 10px;
+    border-color:darkblue ;
+    margin-bottom: 15px;
+}
+
+footer{
+    width:100%;
+    margin-top:90px;
+    text-align: center;
+    background-color: darkblue;
+    color: aliceblue;
+}
+
+@media (max-width:768px){
+
+    .menu{
+        width:100%;
+        margin-left:0;
+    }
+
+    .card{
+        width:90% !important;
+    }
+
+    .reservas{
+        width:90%;
+        margin-left:5%;
+    }
+
+    .quienes-somos{
+        width:90%;
+        margin:20px auto;
+        text-align:center;
+    }
+
+    .nosotros{
+        width:90%;
+        margin:20px auto;
+    }
+
+    .navbar-brand{
+        font-size:1.3rem;
+    }
+
+    .carousel-item img{
+        height:250px;
+        object-fit:cover;
+    }
+
+}
